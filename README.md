@@ -1,33 +1,51 @@
-<p align="center"><img src="./assets/cozy-header.svg" width="100%" alt="Julia Oliveira — developer, designer at heart, curious human"></p>
+<p align="center"><img src="./assets/night-workspace.svg" width="100%" alt="Julia Oliveira — Full-stack developer, illustrated night coding workspace"></p>
 
-<p align="center">
-<a href="https://www.linkedin.com/in/juliak-oliveira"><img src="https://img.shields.io/badge/LinkedIn-243D59?style=flat&logo=linkedin&logoColor=93C5FD" alt="LinkedIn"></a>
-<a href="mailto:jko.juliaoliveira@gmail.com"><img src="https://img.shields.io/badge/Email-502B45?style=flat&logo=gmail&logoColor=F5A6D0" alt="Email"></a>
-<a href="https://github.com/mejuloli?tab=repositories"><img src="https://img.shields.io/badge/Repositories-392C50?style=flat&logo=github&logoColor=C4B5FD" alt="Repositories"></a>
-</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1500&amp;color=C4B5FD&amp;center=true&amp;vCenter=true&amp;width=480&amp;lines=Building+software+with+curiosity;Exploring+AI+and+thoughtful+interfaces;Always+creating%2C+always+learning" alt="Building software with curiosity"></p>
 
-<sub>01 / THE HUMAN BEHIND THE CODE</sub>
+<h2 align="center">About me</h2>
 
-<img align="right" src="./cat.gif" width="145" alt="My animated cat">
+<img align="right" src="./cat.gif" width="155" alt="My animated cat">
 
-## Hello, world!
+```typescript
+const julia = {
+  location: "Curitiba, Brazil",
+  education: "Information Systems @ UTFPR",
+  focus: ["Full-stack", "Applied AI", "UI/UX"],
+  interests: ["Architecture", "Data", "Design"],
+};
+```
 
-I'm Julia, an Information Systems student at UTFPR, based in Curitiba, Brazil. I enjoy building meaningful digital experiences, exploring technology and making complex things feel simple.
-
-**My interests:** full-stack engineering, applied AI, software architecture and thoughtful interfaces.
+I enjoy building useful software and making complex things feel simple.
 
 <br clear="right">
 
-<sub>02 / FROM MY WORKSPACE</sub>
-
-## Selected projects
+<h2 align="center">Tech stack</h2>
 
 <p align="center">
-<a href="https://github.com/mejuloli/digital-planner"><img width="48%" src="./assets/digital-planner.svg" alt="Digital Planner — Personal planning, notes &amp; habits; React · Supabase"></a>
-<a href="https://github.com/mejuloli/azure-studybuddy"><img width="48%" src="./assets/azure-studybuddy.svg" alt="StudyBuddy — Study tools &amp; workflow planning; Python · Ollama"></a>
+<img src="https://skillicons.dev/icons?i=py,java,ts,js,c,react,nextjs,vite,html,css&amp;theme=dark&amp;perline=10" alt="Python, Java, TypeScript, JavaScript, C, React, Next.js, Vite, HTML, CSS">
 <br>
-<a href="https://github.com/mejuloli/fintrack-analytics"><img width="48%" src="./assets/fintrack-analytics.svg" alt="FinTrack Analytics — Synthetic transaction analytics; React · Django"></a>
-<a href="https://github.com/mejuloli/os_management"><img width="48%" src="./assets/os_management.svg" alt="Service Order API — Layered service management API; Java · Spring Boot"></a>
+<img src="https://skillicons.dev/icons?i=django,flask,spring,postgres,supabase,docker,git,linux,rabbitmq,figma&amp;theme=dark&amp;perline=10" alt="Django, Flask, Spring, PostgreSQL, Supabase, Docker, Git, Linux, RabbitMQ, Figma">
+</p>
+
+<h2 align="center">GitHub analytics</h2>
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mejuloli&amp;show_icons=true&amp;hide_border=false&amp;bg_color=15141F&amp;title_color=F5A6D0&amp;text_color=D0CBDD&amp;icon_color=C4B5FD&amp;border_color=383044" alt="GitHub statistics">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mejuloli&amp;layout=compact&amp;bg_color=15141F&amp;title_color=93C5FD&amp;text_color=D0CBDD&amp;border_color=383044" alt="Top repository languages">
+</p>
+<p align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mejuloli&amp;bg_color=15141f&amp;color=c4b5fd&amp;line=f5a6d0&amp;point=93c5fd&amp;area=true&amp;area_color=8b5cf6&amp;hide_border=true" alt="Recent GitHub contribution activity">
+</p>
+<p align="center"><sub>Public GitHub activity and repository language composition.</sub></p>
+
+<h2 align="center">Featured projects</h2>
+
+<p align="center">
+<a href="https://github.com/mejuloli/digital-planner"><img width="48%" src="./assets/digital-planner.svg" alt="Digital Planner"></a>
+<a href="https://github.com/mejuloli/azure-studybuddy"><img width="48%" src="./assets/azure-studybuddy.svg" alt="StudyBuddy"></a>
+<br>
+<a href="https://github.com/mejuloli/fintrack-analytics"><img width="48%" src="./assets/fintrack-analytics.svg" alt="FinTrack Analytics"></a>
+<a href="https://github.com/mejuloli/os_management"><img width="48%" src="./assets/os_management.svg" alt="Service Order API"></a>
 </p>
 
 <details>
@@ -40,53 +58,10 @@ I'm Julia, an Information Systems student at UTFPR, based in Curitiba, Brazil. I
 
 </details>
 
-<sub>03 / THINGS I CREATE WITH</sub>
-
-## Toolkit
-
+<details>
+<summary><b>Experience &amp; education</b></summary>
 
 
-
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-392C50?style=flat-square&logo=python&logoColor=F5D9F0)
-![TypeScript](https://img.shields.io/badge/TypeScript-392C50?style=flat-square&logo=typescript&logoColor=F5D9F0)
-![JavaScript](https://img.shields.io/badge/JavaScript-392C50?style=flat-square&logo=javascript&logoColor=F5D9F0)
-![Java](https://img.shields.io/badge/Java-392C50?style=flat-square&logo=openjdk&logoColor=F5D9F0)
-![C](https://img.shields.io/badge/C-392C50?style=flat-square&logo=c&logoColor=F5D9F0)
-
-**Frontend & design**
-
-![React](https://img.shields.io/badge/React-502B45?style=flat-square&logo=react&logoColor=F5D9F0)
-![Next.js](https://img.shields.io/badge/Next.js-502B45?style=flat-square&logo=nextdotjs&logoColor=F5D9F0)
-![Vite](https://img.shields.io/badge/Vite-502B45?style=flat-square&logo=vite&logoColor=F5D9F0)
-![Figma](https://img.shields.io/badge/Figma-502B45?style=flat-square&logo=figma&logoColor=F5D9F0)
-![HTML](https://img.shields.io/badge/HTML-502B45?style=flat-square&logo=html5&logoColor=F5D9F0)
-![CSS](https://img.shields.io/badge/CSS-502B45?style=flat-square&logo=css&logoColor=F5D9F0)
-
-**Backend & data**
-
-![Django](https://img.shields.io/badge/Django-243D59?style=flat-square&logo=django&logoColor=F5D9F0)
-![Flask](https://img.shields.io/badge/Flask-243D59?style=flat-square&logo=flask&logoColor=F5D9F0)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-243D59?style=flat-square&logo=springboot&logoColor=F5D9F0)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-243D59?style=flat-square&logo=postgresql&logoColor=F5D9F0)
-![Supabase](https://img.shields.io/badge/Supabase-243D59?style=flat-square&logo=supabase&logoColor=F5D9F0)
-
-**Tools & experimentation**
-
-![Docker](https://img.shields.io/badge/Docker-392C50?style=flat-square&logo=docker&logoColor=F5D9F0)
-![Git](https://img.shields.io/badge/Git-392C50?style=flat-square&logo=git&logoColor=F5D9F0)
-![Linux](https://img.shields.io/badge/Linux-392C50?style=flat-square&logo=linux&logoColor=F5D9F0)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-392C50?style=flat-square&logo=rabbitmq&logoColor=F5D9F0)
-![Streamlit](https://img.shields.io/badge/Streamlit-392C50?style=flat-square&logo=streamlit&logoColor=F5D9F0)
-![Ollama](https://img.shields.io/badge/Ollama-392C50?style=flat-square&logo=ollama&logoColor=F5D9F0)
-
-
-
-<sub>04 / THE JOURNEY SO FAR</sub>
-
-## Experience
 
 
 **Neosilos** · Full-Stack Development Intern  
@@ -109,16 +84,22 @@ Team coordination and marketing; contributed to a first-place result in the Alta
 
 Robotics and programming workshops for children and co-authorship of a STEAM education paper recognized with an Honorable Mention.
 
-<details>
-<summary>Education & recognition</summary>
 
-- B.Sc. in Information Systems — UTFPR, in progress.
-- Honorable Mention — Computer on the Beach, for *Diálogos sobre Mulheres em STEAM*.
-- Honorable Mentions — UTF.c programming competition, 2023 and 2024.
+
+
+
+**Education:** B.Sc. in Information Systems, UTFPR — in progress.
+
+**Recognition:** Honorable Mention at Computer on the Beach; UTF.c programming competition honorable mentions (2023, 2024).
 
 </details>
 
+<h2 align="center">Connect with me</h2>
 
----
+<p align="center">
+<a href="https://www.linkedin.com/in/juliak-oliveira"><img src="https://img.shields.io/badge/LinkedIn-93C5FD?style=for-the-badge&amp;logo=linkedin&amp;logoColor=15141F" alt="LinkedIn"></a>
+<a href="mailto:jko.juliaoliveira@gmail.com"><img src="https://img.shields.io/badge/Email-F5A6D0?style=for-the-badge&amp;logo=gmail&amp;logoColor=15141F" alt="Email"></a>
+<a href="https://github.com/mejuloli?tab=repositories"><img src="https://img.shields.io/badge/Repositories-C4B5FD?style=for-the-badge&amp;logo=github&amp;logoColor=15141F" alt="Repositories"></a>
+</p>
 
 <p align="center"><i>Always creating, always learning. ♡</i></p>

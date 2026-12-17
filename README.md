@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./cat.gif" width="125" alt="Animated cat" />
+</p>
+
 <h1 align="center">Julia Oliveira</h1>
 
 <p align="center">

@@ -1,55 +1,34 @@
-<p align="center">
-  <img src="./cat.gif" width="150" alt="Animated cat">
-</p>
-<p align="center"><sub>S O F T W A R E &nbsp; / &nbsp; D E S I G N &nbsp; / &nbsp; C U R I O S I T Y</sub></p>
-<h1 align="center">Julia Oliveira ♡</h1>
-<p align="center"><i>Building useful things with a thoughtful approach to design.</i></p>
-<p align="center">Information Systems @ UTFPR · Curitiba, Brazil</p>
+<p align="center"><img src="./assets/cozy-header.svg" width="100%" alt="Julia Oliveira — developer, designer at heart, curious human"></p>
+
 <p align="center">
 <a href="https://www.linkedin.com/in/juliak-oliveira"><img src="https://img.shields.io/badge/LinkedIn-243D59?style=flat&logo=linkedin&logoColor=93C5FD" alt="LinkedIn"></a>
 <a href="mailto:jko.juliaoliveira@gmail.com"><img src="https://img.shields.io/badge/Email-502B45?style=flat&logo=gmail&logoColor=F5A6D0" alt="Email"></a>
 <a href="https://github.com/mejuloli?tab=repositories"><img src="https://img.shields.io/badge/Repositories-392C50?style=flat&logo=github&logoColor=C4B5FD" alt="Repositories"></a>
 </p>
 
----
+<sub>01 / THE HUMAN BEHIND THE CODE</sub>
 
-## 01 / About
+<img align="right" src="./cat.gif" width="145" alt="My animated cat">
 
-I'm an Information Systems student and full-stack developer interested in the intersection of software engineering, product thinking and interface design. I enjoy turning complex problems into clear, useful digital experiences.
+## Hello, world!
 
-**Currently exploring:** applied AI, software architecture, data visualization and thoughtful interfaces.
+I'm Julia, an Information Systems student at UTFPR, based in Curitiba, Brazil. I enjoy building meaningful digital experiences, exploring technology and making complex things feel simple.
 
-## 02 / Selected work
+**My interests:** full-stack engineering, applied AI, software architecture and thoughtful interfaces.
 
-<sub>PERSONAL PROJECTS &nbsp; / &nbsp; ENGINEERING EXPERIMENTS</sub>
+<br clear="right">
 
-### [Digital Planner ↗](https://github.com/mejuloli/digital-planner)
-![Productivity](https://img.shields.io/badge/PRODUCTIVITY-502B45?style=flat-square&color=502B45)
+<sub>02 / FROM MY WORKSPACE</sub>
 
-A personal workspace for planning, studies, finance, fitness and habits, with authentication, rich-text notes, global search and shared notes.
+## Selected projects
 
-`React 19` · `Supabase` · `Vite` · `TipTap`
-
-### [StudyBuddy ↗](https://github.com/mejuloli/azure-studybuddy)
-![Applied AI](https://img.shields.io/badge/APPLIED_AI-392C50?style=flat-square)
-
-An AI-assisted study and workflow planning tool that generates summaries, explanations, review questions and automation suggestions.
-
-`Python` · `Streamlit` · `Ollama` · `Azure OpenAI (optional)`
-
-### [FinTrack Analytics ↗](https://github.com/mejuloli/fintrack-analytics)
-![Data](https://img.shields.io/badge/FULL_STACK_%26_DATA-243D59?style=flat-square)
-
-A full-stack application for importing, validating and analyzing synthetic financial transactions, with JWT authentication and a containerized environment.
-
-`React` · `TypeScript` · `Django REST` · `PostgreSQL` · `Docker`
-
-### [Service Order API ↗](https://github.com/mejuloli/os_management)
-![Backend](https://img.shields.io/badge/BACKEND-392C50?style=flat-square)
-
-A layered REST API for managing clients, technicians and service orders, with validation, centralized error handling and API documentation.
-
-`Java` · `Spring Boot` · `JPA` · `PostgreSQL`
+<p align="center">
+<a href="https://github.com/mejuloli/digital-planner"><img width="48%" src="./assets/digital-planner.svg" alt="Digital Planner — Personal planning, notes &amp; habits; React · Supabase"></a>
+<a href="https://github.com/mejuloli/azure-studybuddy"><img width="48%" src="./assets/azure-studybuddy.svg" alt="StudyBuddy — Study tools &amp; workflow planning; Python · Ollama"></a>
+<br>
+<a href="https://github.com/mejuloli/fintrack-analytics"><img width="48%" src="./assets/fintrack-analytics.svg" alt="FinTrack Analytics — Synthetic transaction analytics; React · Django"></a>
+<a href="https://github.com/mejuloli/os_management"><img width="48%" src="./assets/os_management.svg" alt="Service Order API — Layered service management API; Java · Spring Boot"></a>
+</p>
 
 <details>
 <summary>More from my workspace ↗</summary>
@@ -61,7 +40,10 @@ A layered REST API for managing clients, technicians and service orders, with va
 
 </details>
 
-## 03 / Toolkit
+<sub>03 / THINGS I CREATE WITH</sub>
+
+## Toolkit
+
 
 
 
@@ -101,7 +83,11 @@ A layered REST API for managing clients, technicians and service orders, with va
 ![Ollama](https://img.shields.io/badge/Ollama-392C50?style=flat-square&logo=ollama&logoColor=F5D9F0)
 
 
-## 04 / Experience
+
+<sub>04 / THE JOURNEY SO FAR</sub>
+
+## Experience
+
 
 **Neosilos** · Full-Stack Development Intern  
 <sub>2026</sub>
@@ -132,6 +118,7 @@ Robotics and programming workshops for children and co-authorship of a STEAM edu
 
 </details>
 
+
 ---
 
-<p align="center"><sub>MADE WITH CURIOSITY &nbsp; ♡ &nbsp; ALWAYS LEARNING</sub></p>
+<p align="center"><i>Always creating, always learning. ♡</i></p>
